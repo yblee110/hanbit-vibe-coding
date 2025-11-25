@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 말투 변환기</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🍂 AI 말투 변환기</h1>
+        <p>보내는 대상과 내용을 입력하면, AI가 적절한 말투로 변경합니다.</p>
+
+        <div class="form-group">
+            <label for="recipient">받는 분 (대상)</label>
+            <select id="recipient">
+                <option value="부모님">타팀 동료</option>
+                <option value="직장상사">직장 상사</option>
+                <option value="친구">친구/지인</option>
+                <option value="선생님">선생님/교수님</option>
+                <option value="거래처">거래처</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="original-text">변환할 내용 (핵심 키워드나 평소 말투로)</label>
+            <textarea id="original-text" rows="4" placeholder="예: 일이 너무 많은데.. 나말고 돈 많이 받는 당신이 해줘."></textarea>
+        </div>
+
+        <button id="convert-btn">AI로 정중하게 변환하기 ✨</button>
+
+        <div class="result-container">
+            <label for="converted-text">변환된 메시지</label>
+            <textarea id="converted-text" rows="6" readonly placeholder="결과가 여기에 표시됩니다."></textarea>
+            
+            <button id="copy-btn">복사하기</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>

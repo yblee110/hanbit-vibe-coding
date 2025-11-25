@@ -1,0 +1,6 @@
+firebase-functions
+firebase-admin
+Flask
+google-generativeai
+python-dotenv
+flask-cors
